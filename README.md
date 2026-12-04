@@ -59,6 +59,7 @@ class LauaneSantana:
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| 🎮 [**Press Start: Voluntariado**](https://github.com/lauanesantana/press-start) | Sistema web que conecta ONGs e voluntários, com controle de acesso por perfil | Java · Servlet/JSP · MySQL · SHA-512 |
 | 🛡️ [**SENTRA**](https://github.com/lauanesantana/sentra-security) | API segura com auditoria e detecção de atividades suspeitas | Java · Spring Boot · OWASP · AWS · 🚧 em construção |
 | 🚌 [**Clocker Bus**](https://github.com/lauanesantana/Clocker-Bus) | Rastreamento de ônibus universitário em tempo real | JavaScript · Node · Socket.IO · Leaflet · Jest |
 | 🌞 [**Sol — Venha Brincar!**](https://github.com/lauanesantana/sol_kotlin_application) | App educativo infantil com jogos e relatórios | Kotlin · Room · Coroutines |
