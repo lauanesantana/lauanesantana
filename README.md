@@ -1,228 +1,76 @@
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════════
-     BANNER PRINCIPAL
-════════════════════════════════════════════════════════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,30:1a0a2e,60:ff2d78,100:2dd4bf&height=220&section=header&text=LAUANE%20SANTANA&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=Java%20Back-end%20%7C%20Security%20%7C%20AI&descSize=15&descAlignY=62&descColor=ff80b5&animation=fadeIn&fontAlign=50&stroke=ff2d78&strokeWidth=1" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,30:1a0a2e,60:ff2d78,100:2dd4bf&height=220&section=header&text=LAUANE%20SANTANA&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=Cybersecurity%20%7C%20Cloud%20%7C%20Automation&descSize=15&descAlignY=62&descColor=ff80b5&animation=fadeIn&fontAlign=50&stroke=ff2d78&strokeWidth=1" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2800&pause=700&color=FF2D78&center=true&vCenter=true&repeat=true&width=700&height=50&lines=☕+Java+Back-end+Developer+in+progress;🔐+Security+by+design%2C+not+by+accident;🤖+AI+%26+Automation;⚡+Why+not+me%3F)](https://git.io/typing-svg)
 
-<!-- TYPING 1 -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2800&pause=700&color=FF2D78&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=50&lines=🔐+Security+is+not+a+product+—+it's+a+process;☁️+Cloud+%7C+AWS+%7C+Red+Hat+%7C+Cisco;🕵️+Penetration+Testing+%26+Threat+Analysis;🤖+AI+Automation+Developer+;⚡+Building+an+extraordinary+career)](https://git.io/typing-svg)
-
-<br/>
-
-<!-- TYPING 2 -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=14&duration=4000&pause=1200&color=2DD4BF&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=35&lines=%5B+SYSTEM+ONLINE+%5D+Initializing+security+protocols...;%5B+ACCESS+GRANTED+%5D+Welcome+to+my+digital+fortress.;%5B+SCANNING+%5D+Vulnerabilities+detected+%26+patched.;%5B+ENCRYPTING+%5D+Data+secured.+Connection+established.)](https://git.io/typing-svg)
-
-<br/>
-
-<!-- BADGES -->
-<img src="https://img.shields.io/badge/🔒_STATUS-SECURE-ff2d78?style=for-the-badge&labelColor=0d0d0d" />
-<img src="https://img.shields.io/badge/⚡_FOCUS-Cybersecurity-a78bfa?style=for-the-badge&labelColor=0d0d0d" />
-<img src="https://img.shields.io/badge/☁️_CLOUD-AWS_&_RedHat-2dd4bf?style=for-the-badge&labelColor=0d0d0d" />
-<img src="https://img.shields.io/badge/📍_BASE-São_Paulo_BR-ff80b5?style=for-the-badge&labelColor=0d0d0d" />
-
-<br/><br/>
+<img src="https://img.shields.io/badge/🎓_ADS-IFSP_Araraquara-ff2d78?style=for-the-badge&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/⚡_FOCUS-Java_·_Security_·_AI-a78bfa?style=for-the-badge&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/📍_BASE-Araraquara_SP_BR-2dd4bf?style=for-the-badge&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/🌎_English-Advanced-ff80b5?style=for-the-badge&labelColor=0d0d0d" />
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
 </div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     SOBRE MIM
-════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
 
 ## 🔐 `whoami`
 
-</div>
-
-<img align="right" width="260" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" />
-
 ```python
 class LauaneSantana:
-
-    identity  = "Developer & Security Enthusiast"
-    location  = "São Paulo, Brasil 🇧🇷"
-    focus     = ["Cybersecurity", "Cloud", "Automation", "AI"]
-
-    stack = {
-        "security" : ["Pentest", "OWASP", "Threat Analysis", "IDS/SIEM"],
-        "cloud"    : ["AWS", "Red Hat", "Linux"],
-        "network"  : ["Cisco", "TCP/IP", "Wireshark", "pfSense"],
-        "dev"      : ["Python", "JavaScript", "Java", "Kotlin"],
-        "tools"    : ["n8n", "Make", "OpenAI API", "Git"],
-    }
-
-    currently_doing = [
-        "🔐 Studying offensive & defensive security",
-        "☁️  Building expertise in AWS & Red Hat",
-        "🤖 Developing AI automations at Lead2Sales",
-        "📚 Consistent daily learning — no exceptions",
-    ]
-
+    role      = "Estudante de ADS @ IFSP Araraquara (conclusão: dez/2027)"
+    now       = "Estágio em Customer Success & Soluções com IA (SaaS)"
+    focus     = ["Java Back-end", "Application Security", "AI & Automation"]
+    learning  = ["Spring Boot", "OWASP", "AWS", "Red Hat / Linux"]
+    wins      = ["🥇 1º lugar — Hackathon de Dados Abertos IFSP (capitã do time)"]
     philosophy = "Why not me?"
 ```
 
-<br clear="right"/>
-<br/>
+- 🔭 Construindo o **[SENTRA](https://github.com/lauanesantana/sentra-security)**, uma API REST em Java/Spring Boot pensada com segurança desde a arquitetura (autenticação, auditoria e detecção de atividades suspeitas).
+- 🛡️ Trilha em segurança: **Cisco Ethical Hacker**, **Cisco Introduction to Cybersecurity** e mentoria de Cybersecurity da **CyberSecurityGirls BR** (42h).
+- 🤝 No estágio, levanto requisitos com clientes, faço a triagem de bugs e registro demandas para o time de desenvolvimento (Jira e Azure DevOps).
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-<!-- ═══════════════════════════════════════════════════════════════
-     TECH STACK
-════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
 ## ⚡ `tech --stack`
 
-### ◈ Languages I code in
+**Linguagens**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,js,html,css&theme=dark" />
 
-<a href="#"><img src="https://skillicons.dev/icons?i=python,js,java,kotlin,c,html,css&theme=dark&perline=7" /></a>
+**Back-end, dados e testes**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,mysql,postgres&theme=dark" />
+<img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white&labelColor=0d0d0d" />
 
-### ◈ Security & Infrastructure
+**Mobile, infra e ferramentas**
 
-<a href="#"><img src="https://skillicons.dev/icons?i=linux,redhat&theme=dark" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Suricata-EF7E2B?style=for-the-badge&logo=suricata&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white&labelColor=0d0d0d" /></a>
-
-<br/>
-
-### ◈ Cloud & DevOps
-
-<a href="#"><img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions&theme=dark&perline=5" /></a>
-
-<br/>
-
-### ◈ AI & Automation
-
-<a href="#"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Anthropic-ff2d78?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0d0d0d" /></a>
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=androidstudio,linux,docker,aws,git,github,figma&theme=dark" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d0d0d" />
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     FERRAMENTAS
-════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🛠️ `tools --active`
-
-<a href="#"><img src="https://skillicons.dev/icons?i=vscode,obsidian,figma,postman,mysql,notion&theme=dark&perline=6" /></a>
-
-<br/>
-
-<a href="#"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=virtualbox&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/nmap-214478?style=for-the-badge&logo=nmap&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=0d0d0d" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white&labelColor=0d0d0d" /></a>
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-<!-- ═══════════════════════════════════════════════════════════════
-     PROJETOS
-════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
 
 ## 🗂️ `projects --featured`
 
-<a href="https://github.com/lauanesantana/security-studies">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lauanesantana&repo=security-studies&theme=tokyonight&border_color=ff2d78&bg_color=0d0d0d&title_color=ff80b5&text_color=e8e6f0&icon_color=2dd4bf" />
-</a>
-<a href="https://github.com/lauanesantana/home-lab">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lauanesantana&repo=home-lab&theme=tokyonight&border_color=ff2d78&bg_color=0d0d0d&title_color=ff80b5&text_color=e8e6f0&icon_color=2dd4bf" />
-</a>
-
-<br/><br/>
-
-| 🔐 security-studies | 🏠 home-lab | 🤖 automation-flows |
-|:---:|:---:|:---:|
-| Write-ups TryHackMe, notas técnicas e estudos ofensivos/defensivos | pfSense + Suricata + Wazuh — lab de segurança documentado do zero | Automações com n8n, Make e IA desenvolvidas no estágio |
-| ![Active](https://img.shields.io/badge/●-ACTIVE-2dd4bf?style=flat-square&labelColor=0d0d0d) | ![Building](https://img.shields.io/badge/●-BUILDING-fbbf24?style=flat-square&labelColor=0d0d0d) | ![Active](https://img.shields.io/badge/●-ACTIVE-2dd4bf?style=flat-square&labelColor=0d0d0d) |
-
-</div>
-
-<br/>
+| Projeto | O que é | Stack |
+|---|---|---|
+| 🛡️ [**SENTRA**](https://github.com/lauanesantana/sentra-security) | API segura com auditoria e detecção de atividades suspeitas | Java · Spring Boot · OWASP · AWS · 🚧 em construção |
+| 🚌 [**Clocker Bus**](https://github.com/lauanesantana/Clocker-Bus) | Rastreamento de ônibus universitário em tempo real | JavaScript · Node · Socket.IO · Leaflet · Jest |
+| 🌞 [**Sol — Venha Brincar!**](https://github.com/lauanesantana/sol_kotlin_application) | App educativo infantil com jogos e relatórios | Kotlin · Room · Coroutines |
+| ☁️ [**Cloud Dreams**](https://github.com/lauanesantana/Guia-de-Turismo) | Guia de turismo com contato por telefone, mapa e e-mail | Kotlin · Android Intents |
+| ⭐ [**Star Wars Explorer**](https://github.com/lauanesantana/Projeto-Site-StarWars) | Site dinâmico que consome uma API REST, com cache | JavaScript · Fetch API |
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-<!-- ═══════════════════════════════════════════════════════════════
-     GITHUB STATS
-════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
 
 ## 📊 `github --stats`
 
-<br/>
-
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=lauanesantana&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&bg_color=0d0d0d&border_color=ff2d78&title_color=ff80b5&text_color=e8e6f0&icon_color=2dd4bf&ring_color=ff2d78" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauanesantana&layout=compact&langs_count=7&theme=tokyonight&bg_color=0d0d0d&border_color=ff2d78&title_color=ff80b5&text_color=e8e6f0" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lauanesantana&theme=tokyonight&background=0d0d0d&border=ff2d78&ring=ff80b5&fire=2dd4bf&currStreakLabel=ff80b5&sideLabels=e8e6f0&currStreakNum=ffffff&sideNums=e8e6f0&dates=7c7a8a" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lauanesantana&bg_color=0d0d0d&color=ff80b5&line=ff2d78&point=2dd4bf&area=true&area_color=ff2d78&hide_border=false&border_color=ff2d78&title_color=ff80b5" width="95%" />
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     TROPHIES — aparecem conforme o perfil cresce
-════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🏆 `achievements --list`
-
-<img src="https://github-profile-trophy.vercel.app/?username=lauanesantana&theme=tokyonight&no-frame=false&no-bg=false&margin-w=6&row=1&column=7" width="95%" />
-
-> _Os troféus aparecem automaticamente conforme o perfil cresce — commits, repositórios, seguidores e contribuições._
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-<!-- ═══════════════════════════════════════════════════════════════
-     SNAKE
-════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🐍 `contributions --trace`
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=lauanesantana&show_icons=true&theme=tokyonight&include_all_commits=true&bg_color=0d0d0d&border_color=ff2d78&title_color=ff80b5&text_color=e8e6f0&icon_color=2dd4bf" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauanesantana&layout=compact&langs_count=6&theme=tokyonight&bg_color=0d0d0d&border_color=ff2d78&title_color=ff80b5&text_color=e8e6f0" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lauanesantana/lauanesantana/output/github-contribution-grid-snake-dark.svg" />
@@ -230,44 +78,11 @@ class LauaneSantana:
   <img alt="Snake contribution animation" src="https://raw.githubusercontent.com/lauanesantana/lauanesantana/output/github-contribution-grid-snake-dark.svg" width="95%" />
 </picture>
 
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════
-     CONNECT
-════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
 ## 🌐 `connect --network`
 
-<br/>
-
-<a href="https://www.linkedin.com/in/lauane-santana" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d0d" />
-</a>
-&nbsp;
-<a href="https://tryhackme.com/p/lauanesantana" target="_blank">
-  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d0d0d" />
-</a>
-&nbsp;
-<a href="mailto:lauanesantana60@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d0d" />
-</a>
-&nbsp;
-<a href="https://github.com/lauanesantana">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0d0d" />
-</a>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=lauanesantana&label=PROFILE+VIEWS&color=ff2d78&style=for-the-badge&labelColor=0d0d0d)
-![Followers](https://img.shields.io/github/followers/lauanesantana?label=FOLLOWERS&style=for-the-badge&color=2dd4bf&labelColor=0d0d0d&logo=github)
-
-<br/><br/>
+<a href="https://www.linkedin.com/in/lauanesantana"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d0d" /></a>
+<a href="https://tryhackme.com/p/lauanesantana"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d0d0d" /></a>
+<a href="mailto:lauanesantana60@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d0d" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:1a0a2e,70:ff2d78,100:2dd4bf&height=130&section=footer&animation=fadeIn" />
 
